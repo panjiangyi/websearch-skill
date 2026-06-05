@@ -1,0 +1,4 @@
+interface:
+  display_name: "Websearch"
+  short_description: "No-key Baidu web search"
+  default_prompt: "Use $websearch to search Baidu and fetch source content without API keys."
